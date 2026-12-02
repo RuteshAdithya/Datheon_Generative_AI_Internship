@@ -1,0 +1,34 @@
+
+TAX INVOICE
+
+Invoice Number: INV-2026-105
+
+Vendor:
+ABC Technologies Private Limited
+Bangalore, Karnataka, India
+
+Invoice Date: 25 November 2026
+Due Date: 10 December 2026
+
+Bill To:
+XYZ Solutions Private Limited
+
+Items:
+
+1. Laptop
+   Quantity: 2
+   Unit Price: 45000
+   Amount: 90000
+
+2. Wireless Mouse
+   Quantity: 2
+   Unit Price: 1000
+   Amount: 2000
+
+Subtotal: 92000
+GST: 18%
+Tax Amount: 16560
+
+Grand Total: INR 108560
+
+Payment Terms: Within 15 days.
